@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local backups, dataset revisions and reviewed evidence
+/backups/
+/data/*
+!/data/README.md
+!/data/manifests/
+/data/manifests/*
+!/data/manifests/README.md
+/models/*
+/reports/*
+!/reports/published/
+/reports/published/*
+!/reports/published/historical-evaluation.json
+/notebooks/reports/
+/.pytest_cache/
+/build/
+/dist/
+
+# Local logs, model files and credentials
+*.log
+*.keras
+*.h5
+*.ckpt
+.env
+.env.*
+/.aws/
+/.codex/
+/.agents/
+
+# Owner-only release preparation and legacy scratch tools
+/GITHUB_RELEASE_CHECKLIST.md
+/FINAL_PROJECT_REPORT.md
+/PUBLIC_FILES.txt
+/TODO.md
+/docs/PUBLICATION.md
+/AUDIT_NOTES_RU.md
+/audit_duplicates.py
+/audit_images.py
+/fix_dataset.py
+/fix_dataset_v2.py
+/inspect_duplicates.py
+/inspect_majority.py
+/verify_dataset.py
